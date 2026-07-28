@@ -1,5 +1,4 @@
 import { SplashScreen } from '@capacitor/splash-screen';
-import { Camera } from '@capacitor/camera';
 
 window.customElements.define(
   'capacitor-welcome',
@@ -94,7 +93,7 @@ window.customElements.define(
 
       self.shadowRoot.querySelector('#take-photo').addEventListener('click', async function (e) {
         try {
-          const photo = await Camera.getPhoto({
+          /*const photo = await Camera.getPhoto({
             resultType: 'uri',
           });
 
@@ -103,7 +102,7 @@ window.customElements.define(
             return;
           }
 
-          image.src = photo.webPath;
+          image.src = photo.webPath;*/
         } catch (e) {
           console.warn('User cancelled', e);
         }
