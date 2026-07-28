@@ -15,6 +15,7 @@
   "dependencies": {
     "@capacitor/android": "next",
     "@capacitor/core": "next",
+    "@capacitor/background-runner": "4.0.0-dev.28jul2026",
     "@capacitor/splash-screen": "next"
   },
   "devDependencies": {
